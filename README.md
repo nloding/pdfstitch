@@ -4,7 +4,7 @@ A simple Python CLI tool for merging all pages of a PDF into a single page, stac
 
 ## But why?
 
-You can read about it on Reddit here:
+You can read about it on Reddit here: https://www.reddit.com/r/BaseballScorecards/comments/1tl3fn6/thirty81_scorecards_as_singlepage_pdfs_vertical/
 
 For example, a two-page PDF like this:
 
