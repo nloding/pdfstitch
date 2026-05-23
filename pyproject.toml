@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "pdfstitch"
+version = "0.1.0"
+description = "Merge multi-page PDFs into a single page, stacked or side-by-side"
+authors = []
+packages = [{ include = "pdfstitch.py" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+pymupdf = ">=1.24.0"
+
+[tool.poetry.scripts]
+pdfstitch = "pdfstitch:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
